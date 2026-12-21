@@ -82,7 +82,7 @@
     "streamify-array": "^2.0.0",
     "streamify-string": "^1.0.1",
     "ts-jest": "^29.4.4",
-    "ts-loader": "^9.5.1",
+    "ts-loader": "^10.0.0",
     "ts-node": "^10.9.2",
     "typedoc": "^0.28.0",
     "typescript": "^5.9.3",
