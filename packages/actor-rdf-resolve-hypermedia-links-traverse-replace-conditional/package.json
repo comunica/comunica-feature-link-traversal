@@ -41,7 +41,7 @@
     "build:components": "componentsjs-generator"
   },
   "dependencies": {
-    "@comunica/bus-rdf-resolve-hypermedia-links": "^5.0.3",
-    "@comunica/core": "^5.0.3"
+    "@comunica/bus-rdf-resolve-hypermedia-links": "^5.6.1",
+    "@comunica/core": "^5.6.1"
   }
 }
