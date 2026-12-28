@@ -6,6 +6,6 @@
   "import": [
     "ccqslt:config/rdf-join/actors-inner-adaptive.json",
     "ccqs:config/rdf-join/actors-minus.json",
-    "ccqs:config/rdf-join/actors-optional.json"
+    "ccqs:config/rdf-join/actors-optional-v5-5-1.json"
   ]
 }

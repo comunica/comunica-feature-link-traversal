@@ -25,6 +25,7 @@ describe('ActorOptimizeQueryOperationInitializeLinkTraversalManager', () => {
   let mediatorQuerySourceDereferenceLink: MediatorQuerySourceDereferenceLink;
   let mediatorMergeBindingsContext: MediatorMergeBindingsContext;
   let mediatorAggregatedStoreFactory: MediatorFactoryAggregatedStore;
+  let aggregatedStore: any;
 
   beforeEach(() => {
     bus = new Bus({ name: 'bus' });
@@ -47,9 +48,10 @@ describe('ActorOptimizeQueryOperationInitializeLinkTraversalManager', () => {
         return { mergeHandlers: {}};
       },
     };
+    aggregatedStore = {};
     mediatorAggregatedStoreFactory = <any> {
       mediate: async() => {
-        return { aggregatedStore: 'AGGSTORE' };
+        return { aggregatedStore };
       },
     };
   });
@@ -117,7 +119,7 @@ describe('ActorOptimizeQueryOperationInitializeLinkTraversalManager', () => {
         expect(mgr).toBeInstanceOf(LinkTraversalManagerMediated);
         expect(mgr.seeds).toEqual([{ url: 'a' }, { url: 'b' }, { url: 'c' }]);
         expect(mgr.linkQueue).toBeInstanceOf(LinkQueueFifo);
-        expect(mgr.aggregatedStore).toBe('AGGSTORE');
+        expect(mgr.aggregatedStore).toBe(aggregatedStore);
         expect(mgr.mediatorRdfResolveHypermediaLinks).toBe(mediatorRdfResolveHypermediaLinks);
         expect(mgr.mediatorQuerySourceDereferenceLink).toBe(mediatorQuerySourceDereferenceLink);
       });
